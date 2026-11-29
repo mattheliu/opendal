@@ -1,0 +1,4 @@
+var searchData=
+[
+  ['example_0',['Example',['../opendal_8h.html#autotoc_md2',1,'Example'],['../opendal_8h.html#autotoc_md3',1,'Example'],['../opendal_8h.html#autotoc_md4',1,'Example'],['../opendal_8h.html#autotoc_md7',1,'Example'],['../opendal_8h.html#autotoc_md12',1,'Example'],['../opendal_8h.html#autotoc_md18',1,'Example'],['../opendal_8h.html#autotoc_md24',1,'Example'],['../opendal_8h.html#autotoc_md27',1,'Example'],['../opendal_8h.html#autotoc_md33',1,'Example'],['../opendal_8h.html#autotoc_md36',1,'Example'],['../opendal_8h.html#autotoc_md39',1,'Example'],['../opendal_8h.html#autotoc_md45',1,'Example'],['../opendal_8h.html#autotoc_md51',1,'Example'],['../opendal_8h.html#autotoc_md54',1,'Example'],['../opendal_8h.html#autotoc_md57',1,'Example'],['../opendal_8h.html#autotoc_md60',1,'Example'],['../opendal_8h.html#autotoc_md66',1,'Example'],['../opendal_8h.html#autotoc_md74',1,'Example'],['../index.html#autotoc_md84',1,'Example']]]
+];
